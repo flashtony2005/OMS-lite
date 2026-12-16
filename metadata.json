@@ -1,0 +1,8 @@
+{
+  "name": "OMS-lite 本体元数据服务控制台",
+  "description": "面向 Agent 与工程团队的只读本体元数据服务（OMS-lite）交互式设计工作台，提供分层架构、渐进式 describe 浏览、白名单 query/search/catalog 沙箱、16 表 DDL 审阅及不可变发布快照与漂移治理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
